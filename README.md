@@ -4,6 +4,7 @@
 [![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/en-us/sql-server)
 [![DAX](https://img.shields.io/badge/Analytics-DAX-512BD4)](https://learn.microsoft.com/en-us/dax/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Repository checks](https://github.com/MurtazaHussain72/loan-default-risk-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/MurtazaHussain72/loan-default-risk-analysis/actions/workflows/ci.yml)
 
 A business intelligence project that analyzes loan portfolio data to surface default patterns, borrower risk characteristics, and portfolio trends through an interactive Power BI dashboard.
 
