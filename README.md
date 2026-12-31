@@ -84,6 +84,8 @@ The following findings are reported by the current dashboard:
 
 These are descriptive portfolio observations, not proof of causation or a substitute for a validated credit-scoring model.
 
+**Extended analysis:** Additional exploratory findings calculated from the source CSV are documented in [docs/INSIGHTS.md](docs/INSIGHTS.md). Reproducible MySQL queries are available in [analysis/additional_analysis.sql](analysis/additional_analysis.sql). These supplementary findings are kept separate from the original dashboard findings.
+
 ## Technology Stack
 
 | Technology | Role |
@@ -102,6 +104,12 @@ loan-default-risk-analysis/
 │   ├── loan-default-overview.png
 │   ├── applicant-demographics.png
 │   └── financial-risk-metrics.png
+├── analysis/
+│   └── additional_analysis.sql
+├── docs/
+│   ├── DATA_DICTIONARY.md
+│   ├── DAX_MEASURES.md
+│   └── INSIGHTS.md
 ├── loan_default.pbix
 ├── README.md
 ├── LICENSE
