@@ -84,7 +84,7 @@ The following findings are reported by the current dashboard:
 
 These are descriptive portfolio observations, not proof of causation or a substitute for a validated credit-scoring model.
 
-**Extended analysis:** Additional exploratory findings calculated from the source CSV are documented in [docs/INSIGHTS.md](docs/INSIGHTS.md). Reproducible MySQL queries are available in [analysis/additional_analysis.sql](analysis/additional_analysis.sql). These supplementary findings are kept separate from the original dashboard findings.
+**Extended analysis:** Additional exploratory findings calculated from the source CSV are documented in [docs/INSIGHTS.md](docs/INSIGHTS.md). Reproducible MySQL queries are available in [analysis/additional_analysis.sql](analysis/additional_analysis.sql). A separate exploratory logistic regression experiment, its time-based evaluation, and limitations are documented in [docs/MODELING_ANALYSIS.md](docs/MODELING_ANALYSIS.md), with reproducible Python code in [analysis/logistic_regression_analysis.py](analysis/logistic_regression_analysis.py). These supplementary analyses are kept separate from the original dashboard findings.
 
 ## Technology Stack
 
@@ -105,11 +105,14 @@ loan-default-risk-analysis/
 │   ├── applicant-demographics.png
 │   └── financial-risk-metrics.png
 ├── analysis/
-│   └── additional_analysis.sql
+│   ├── additional_analysis.sql
+│   ├── logistic_regression_analysis.py
+│   └── requirements_modeling.txt
 ├── docs/
 │   ├── DATA_DICTIONARY.md
 │   ├── DAX_MEASURES.md
-│   └── INSIGHTS.md
+│   ├── INSIGHTS.md
+│   └── MODELING_ANALYSIS.md
 ├── loan_default.pbix
 ├── README.md
 ├── LICENSE
