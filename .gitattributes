@@ -1,0 +1,4 @@
+# Keep GitHub Linguist focused on the repository's actual source files.
+*.sql linguist-language=SQL
+*.pbix linguist-detectable=false
+*.png linguist-detectable=false
